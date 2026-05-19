@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", Courier, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0F0F0F;
+  color: #E0E0E0;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling - geometric, flat, unrounded */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E63946;
+}
+
+/* Atmospheric subtle radial background */
+.bg-radial-brutalist {
+  background-image: radial-gradient(circle at center, #1A1A1A 0%, #0F0F0F 100%);
+}
+
+/* Grid overlay background with red accent node targets */
+.bg-grid {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(230, 57, 70, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(230, 57, 70, 0.02) 1px, transparent 1px);
+}
+
+/* Vertical metrics text modifier */
+.vertical-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+/* Sharp grid borders */
+.border-brutalist {
+  border: 1px solid #333333;
+}
+
+.border-brutalist-active {
+  border: 1px solid #E63946;
+}
+
+/* Absolute crosshair markers at container corners */
+.crosshair-corner {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: #E63946;
+  pointer-events: none;
+}
+

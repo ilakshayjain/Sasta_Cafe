@@ -1,0 +1,8 @@
+{
+  "name": "OmniStudio AI",
+  "description": "Premium Fullstack Multimodal Generative Playground including Chat with Grounding, Imagen Image Synthesis, Audio Lab narration with dual speaker, and Veo Cinema Runway polling pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
